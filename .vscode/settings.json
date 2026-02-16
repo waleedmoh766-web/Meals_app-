@@ -1,0 +1,5 @@
+{
+    "markdown.suggest.paths.includeWorkspaceHeaderCompletions": "onDoubleHash",
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
